@@ -1,0 +1,698 @@
+{
+ "name": "Facturalo",
+ "repo": "facturalo",
+ "kind": "desktop",
+ "platform": "Windows",
+ "tagline": {
+  "en": "Know exactly who owes you.",
+  "es": "Sabe exactamente quién te debe."
+ },
+ "subtitle": {
+  "en": "Facturalo is a free Windows app that tracks the invoices you are owed: due dates, partial payments, attachments and the balance per customer. It works offline and keeps your data on your PC.",
+  "es": "Facturalo es una app gratuita para Windows que lleva el control de tus facturas por cobrar: vencimientos, abonos, adjuntos y saldo por cliente. Funciona sin conexión y tus datos se quedan en tu equipo."
+ },
+ "description": {
+  "en": "Facturalo is a free, open source Windows app to track receivable invoices: due dates, partial payments, attachments and balance per customer. Offline, no account.",
+  "es": "Facturalo es una app gratuita y de código abierto para Windows que lleva tus facturas por cobrar: vencimientos, abonos, adjuntos y saldo por cliente. Sin conexión y sin cuenta."
+ },
+ "hero_note": {
+  "en": "Free · open source · works offline",
+  "es": "Gratis · código abierto · funciona sin conexión"
+ },
+ "accent": {
+  "light": "#1e3a8a",
+  "dark": "#93c5fd"
+ },
+ "icon": "assets/icon.png",
+ "og_font": "../_comun/fuentes/Inter-SemiBold.ttf",
+ "screens": {
+  "factura": {
+   "light": {
+    "en": "assets/web/factura-claro-en.png",
+    "es": "assets/web/factura-claro-es.png"
+   },
+   "dark": {
+    "en": "assets/web/factura-oscuro-en.png",
+    "es": "assets/web/factura-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Facturalo invoice list with the detail panel open, showing the balance, payments and invoice fields",
+    "es": "Lista de facturas de Facturalo con el panel de detalle abierto: saldo, abonos y datos de la factura"
+   }
+  },
+  "panel": {
+   "light": {
+    "en": "assets/web/panel-claro-en.png",
+    "es": "assets/web/panel-claro-es.png"
+   },
+   "dark": {
+    "en": "assets/web/panel-oscuro-en.png",
+    "es": "assets/web/panel-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Facturalo dashboard with totals to collect, collected this month and overdue, and the balance per customer",
+    "es": "Panel de Facturalo con lo que falta por cobrar, lo cobrado este mes, lo vencido y el saldo por cliente"
+   }
+  },
+  "facturas": {
+   "light": {
+    "en": "assets/web/facturas-claro-en.png",
+    "es": "assets/web/facturas-claro-es.png"
+   },
+   "dark": {
+    "en": "assets/web/facturas-oscuro-en.png",
+    "es": "assets/web/facturas-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Facturalo invoice table with search, status and customer filters and sorting",
+    "es": "Tabla de facturas de Facturalo con búsqueda, filtros por estado y cliente y orden"
+   }
+  },
+  "ajustes": {
+   "light": {
+    "en": "assets/web/ajustes-claro-en.png",
+    "es": "assets/web/ajustes-claro-es.png"
+   },
+   "dark": {
+    "en": "assets/web/ajustes-oscuro-en.png",
+    "es": "assets/web/ajustes-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Facturalo settings: currency, CSV import and export, and JSON backup",
+    "es": "Ajustes de Facturalo: moneda, importar y exportar CSV y copia de seguridad en JSON"
+   }
+  }
+ },
+ "hero_screen": "factura",
+ "stats": [
+  {
+   "value": {
+    "en": "Offline",
+    "es": "Sin conexión"
+   },
+   "label": {
+    "en": "Your data stays on your PC",
+    "es": "Tus datos se quedan en tu equipo"
+   }
+  },
+  {
+   "value": {
+    "en": "No account",
+    "es": "Sin cuenta"
+   },
+   "label": {
+    "en": "No sign-up, no cloud",
+    "es": "Sin registro y sin nube"
+   }
+  },
+  {
+   "value": "CSV + JSON",
+   "label": {
+    "en": "Import, export and back up",
+    "es": "Importa, exporta y respalda"
+   }
+  },
+  {
+   "value": {
+    "en": "Free · MIT",
+    "es": "Gratis · MIT"
+   },
+   "label": {
+    "en": "Open source on GitHub",
+    "es": "Código abierto en GitHub"
+   }
+  }
+ ],
+ "features_title": {
+  "en": "Everything you need to chase a payment.",
+  "es": "Todo para cobrar a tiempo."
+ },
+ "features": [
+  {
+   "icon": "receipt",
+   "title": {
+    "en": "Status that works itself out",
+    "es": "Estado que se calcula solo"
+   },
+   "text": {
+    "en": "Pending, paid or overdue is worked out from due dates and payments. Nothing to update by hand.",
+    "es": "Pendiente, pagada o vencida se calcula con los vencimientos y los abonos. No hay nada que actualizar a mano."
+   }
+  },
+  {
+   "icon": "coins",
+   "title": {
+    "en": "Partial payments",
+    "es": "Abonos parciales"
+   },
+   "text": {
+    "en": "Record each payment with its date and a note. The balance of the invoice updates right away.",
+    "es": "Registra cada abono con su fecha y una nota. El saldo de la factura se actualiza al instante."
+   }
+  },
+  {
+   "icon": "users",
+   "title": {
+    "en": "Balance by customer",
+    "es": "Saldo por cliente"
+   },
+   "text": {
+    "en": "See what each customer still owes, the total to collect and what you collected this month.",
+    "es": "Mira cuánto debe aún cada cliente, el total por cobrar y lo que cobraste este mes."
+   }
+  },
+  {
+   "icon": "paperclip",
+   "title": {
+    "en": "Attach the paper",
+    "es": "Adjunta el documento"
+   },
+   "text": {
+    "en": "Drop an image or PDF on the window. It is copied to the app folder and opens in your usual viewer.",
+    "es": "Suelta una imagen o un PDF en la ventana. Se copia a la carpeta de la app y se abre con tu visor de siempre."
+   }
+  },
+  {
+   "icon": "search",
+   "title": {
+    "en": "Search and filters",
+    "es": "Búsqueda y filtros"
+   },
+   "text": {
+    "en": "Find by customer or number, filter by status or customer, and sort by due date.",
+    "es": "Busca por cliente o número, filtra por estado o cliente y ordena por vencimiento."
+   }
+  },
+  {
+   "icon": "table",
+   "title": {
+    "en": "CSV for Excel",
+    "es": "CSV para Excel"
+   },
+   "text": {
+    "en": "Export to CSV or import one. Invoices with the same customer and number are skipped, not duplicated.",
+    "es": "Exporta a CSV o importa uno. Las facturas con el mismo cliente y número se omiten, no se duplican."
+   }
+  },
+  {
+   "icon": "database",
+   "title": {
+    "en": "JSON backup",
+    "es": "Copia en JSON"
+   },
+   "text": {
+    "en": "One file with every invoice and payment. Export it any time and restore it with a confirmation.",
+    "es": "Un archivo con todas las facturas y abonos. Expórtalo cuando quieras y restáuralo con confirmación."
+   }
+  },
+  {
+   "icon": "keyboard",
+   "title": {
+    "en": "Keyboard shortcuts",
+    "es": "Atajos de teclado"
+   },
+   "text": {
+    "en": "Ctrl+N for a new invoice, Ctrl+F to search, Esc to close the panel.",
+    "es": "Ctrl+N para una factura nueva, Ctrl+F para buscar y Esc para cerrar el panel."
+   }
+  },
+  {
+   "icon": "globe",
+   "title": {
+    "en": "Your currency and language",
+    "es": "Tu moneda y tu idioma"
+   },
+   "text": {
+    "en": "COP, USD, EUR or MXN. English and Spanish. Light and dark themes.",
+    "es": "COP, USD, EUR o MXN. Español e inglés. Tema claro y oscuro."
+   }
+  }
+ ],
+ "showcase_title": {
+  "en": "Built around one question: who still owes me?",
+  "es": "Pensada para una pregunta: ¿quién me debe aún?"
+ },
+ "showcase": [
+  {
+   "screen": "panel",
+   "kicker": {
+    "en": "Dashboard",
+    "es": "Panel"
+   },
+   "title": {
+    "en": "What you are owed, at a glance",
+    "es": "Lo que te deben, de un vistazo"
+   },
+   "text": {
+    "en": "The dashboard adds up your open invoices so you know where you stand before you open a single one.",
+    "es": "El panel suma tus facturas abiertas para que sepas cómo vas sin abrir ninguna."
+   },
+   "points": [
+    {
+     "en": "Total to collect and number of open invoices",
+     "es": "Total por cobrar y número de facturas abiertas"
+    },
+    {
+     "en": "Collected this month and overdue amounts",
+     "es": "Cobrado este mes e importe vencido"
+    },
+    {
+     "en": "Balance for each customer",
+     "es": "Saldo de cada cliente"
+    }
+   ]
+  },
+  {
+   "screen": "factura",
+   "kicker": {
+    "en": "Payments",
+    "es": "Abonos"
+   },
+   "title": {
+    "en": "Follow every payment to zero",
+    "es": "Sigue cada abono hasta saldar"
+   },
+   "text": {
+    "en": "Open an invoice to add payments, edit its details and keep the attached file next to it.",
+    "es": "Abre una factura para añadir abonos, editar sus datos y tener el adjunto a mano."
+   },
+   "points": [
+    {
+     "en": "Partial payments with date and note",
+     "es": "Abonos parciales con fecha y nota"
+    },
+    {
+     "en": "Overdue invoices stand out in red",
+     "es": "Las vencidas se ven en rojo"
+    },
+    {
+     "en": "Attach an image or PDF",
+     "es": "Adjunta una imagen o un PDF"
+    }
+   ]
+  },
+  {
+   "screen": "facturas",
+   "kicker": {
+    "en": "Invoices",
+    "es": "Facturas"
+   },
+   "title": {
+    "en": "Find any invoice in seconds",
+    "es": "Encuentra cualquier factura en segundos"
+   },
+   "text": {
+    "en": "One table with everything. Narrow it down by text, status or customer, and sort by due date.",
+    "es": "Una tabla con todo. Redúcela por texto, estado o cliente y ordénala por vencimiento."
+   },
+   "points": [
+    {
+     "en": "Search by customer or number with Ctrl+F",
+     "es": "Busca por cliente o número con Ctrl+F"
+    },
+    {
+     "en": "Add a new invoice with Ctrl+N",
+     "es": "Añade una factura nueva con Ctrl+N"
+    }
+   ]
+  },
+  {
+   "screen": "ajustes",
+   "kicker": {
+    "en": "Settings",
+    "es": "Ajustes"
+   },
+   "title": {
+    "en": "Your data, in files you control",
+    "es": "Tus datos, en archivos que controlas"
+   },
+   "text": {
+    "en": "Bring invoices in from a spreadsheet, take them out again, or keep a backup. Nothing is locked inside the app.",
+    "es": "Trae facturas desde una hoja de cálculo, sácalas de nuevo o guarda una copia. Nada queda encerrado en la app."
+   },
+   "points": [
+    {
+     "en": "Import and export CSV for Excel",
+     "es": "Importa y exporta CSV para Excel"
+    },
+    {
+     "en": "Back up and restore with JSON",
+     "es": "Copia y restaura con JSON"
+    },
+    {
+     "en": "Pick COP, USD, EUR or MXN",
+     "es": "Elige COP, USD, EUR o MXN"
+    }
+   ]
+  }
+ ],
+ "how": {
+  "title": {
+   "en": "Up and running in three steps.",
+   "es": "En marcha en tres pasos."
+  },
+  "steps": [
+   {
+    "title": {
+     "en": "Download",
+     "es": "Descarga"
+    },
+    "text": {
+     "en": "Get the zip from the latest release on GitHub.",
+     "es": "Baja el zip de la última versión en GitHub."
+    }
+   },
+   {
+    "title": {
+     "en": "Unzip and run",
+     "es": "Descomprime y abre"
+    },
+    "text": {
+     "en": "No installer. Open facturalo.exe.",
+     "es": "Sin instalador. Abre facturalo.exe."
+    }
+   },
+   {
+    "title": {
+     "en": "Add your invoices",
+     "es": "Añade tus facturas"
+    },
+    "text": {
+     "en": "Type them in, or drop a CSV on the window to import them.",
+     "es": "Escríbelas o suelta un CSV en la ventana para importarlas."
+    }
+   }
+  ]
+ },
+ "why": {
+  "intro": {
+   "en": "Facturalo is not an invoicing service: it keeps track of invoices you already issued. Here is how it compares with a spreadsheet and with an online invoicing service (Alegra, as an example from Colombia).",
+   "es": "Facturalo no es un servicio de facturación: lleva el control de las facturas que ya emitiste. Así se compara con una hoja de cálculo y con un servicio de facturación en línea (Alegra, como ejemplo de Colombia)."
+  },
+  "columns": [
+   {
+    "en": "Google Sheets",
+    "es": "Google Sheets"
+   },
+   {
+    "en": "Alegra",
+    "es": "Alegra"
+   }
+  ],
+  "rows": [
+   {
+    "feature": {
+     "en": "Works offline",
+     "es": "Funciona sin conexión"
+    },
+    "values": [
+     true,
+     {
+      "state": "partial",
+      "text": {
+       "en": "Needs the Docs Offline extension in Chrome or Edge",
+       "es": "Necesita la extensión Docs Offline en Chrome o Edge"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Cloud service",
+       "es": "Servicio en la nube"
+      }
+     }
+    ],
+    "source": {
+     "label": "Google Docs Editors Help",
+     "url": "https://support.google.com/docs/answer/6388102"
+    }
+   },
+   {
+    "feature": {
+     "en": "Free, with no trial limit",
+     "es": "Gratis, sin límite de prueba"
+    },
+    "values": [
+     true,
+     {
+      "state": "partial",
+      "text": {
+       "en": "Free of charge, tied to a Google account",
+       "es": "Sin costo, ligada a una cuenta de Google"
+      }
+     },
+     {
+      "state": false,
+      "text": {
+       "en": "No permanent free plan in Colombia; 15-day trial",
+       "es": "Sin plan gratis permanente en Colombia; prueba de 15 días"
+      }
+     }
+    ],
+    "source": {
+     "label": "Alegra blog",
+     "url": "https://blog.alegra.com/es/cuanto-cuesta-programa-factura-electronica/"
+    }
+   },
+   {
+    "feature": {
+     "en": "Issues electronic invoices for the tax authority (DIAN)",
+     "es": "Emite facturas electrónicas ante la DIAN"
+    },
+    "values": [
+     false,
+     false,
+     true
+    ],
+    "source": {
+     "label": "Alegra blog",
+     "url": "https://blog.alegra.com/colombia/alegra-vs-siigo-colombia/"
+    }
+   },
+   {
+    "feature": {
+     "en": "Status from due dates and payments, automatic",
+     "es": "Estado automático según vencimientos y abonos"
+    },
+    "values": [
+     true,
+     {
+      "state": "partial",
+      "text": {
+       "en": "Only with formulas you write",
+       "es": "Solo con fórmulas que escribes"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Varies by product",
+       "es": "Varía según el producto"
+      }
+     }
+    ]
+   },
+   {
+    "feature": {
+     "en": "Your data stays on your PC",
+     "es": "Tus datos se quedan en tu equipo"
+    },
+    "values": [
+     true,
+     false,
+     false
+    ]
+   }
+  ],
+  "note": {
+   "en": "Facturalo does not issue electronic invoices and does not replace accounting software; it only tracks invoices you issued elsewhere. Data on other products comes from the linked sources and may change; check the current plans before deciding.",
+   "es": "Facturalo no emite facturas electrónicas ni sustituye a un software contable: solo lleva el control de facturas que emitiste en otro sitio. Los datos de otros productos vienen de las fuentes enlazadas y pueden cambiar; revisa los planes vigentes antes de decidir."
+  }
+ },
+ "privacy": {
+  "title": {
+   "en": "Your invoices never leave your computer.",
+   "es": "Tus facturas no salen de tu equipo."
+  },
+  "text": {
+   "en": "Facturalo does not connect to the internet. There is no server and no account, just a file in your user folder.",
+   "es": "Facturalo no se conecta a internet. No hay servidor ni cuenta, solo un archivo en tu carpeta de usuario."
+  },
+  "points": [
+   {
+    "icon": "lock",
+    "title": {
+     "en": "One local file",
+     "es": "Un archivo local"
+    },
+    "text": {
+     "en": "Everything is saved in %APPDATA%\\facturalo\\datos.json.",
+     "es": "Todo se guarda en %APPDATA%\\facturalo\\datos.json."
+    }
+   },
+   {
+    "icon": "folder",
+    "title": {
+     "en": "Attachments are copies",
+     "es": "Los adjuntos son copias"
+    },
+    "text": {
+     "en": "Files are copied to the app folder. Removing an attachment never deletes the copy.",
+     "es": "Los archivos se copian a la carpeta de la app. Quitar un adjunto nunca borra la copia."
+    }
+   },
+   {
+    "icon": "code",
+    "title": {
+     "en": "Open source",
+     "es": "Código abierto"
+    },
+    "text": {
+     "en": "MIT license. Read the code on GitHub or build it yourself with Rust.",
+     "es": "Licencia MIT. Lee el código en GitHub o compílalo tú con Rust."
+    }
+   }
+  ]
+ },
+ "requirements": {
+  "title": {
+   "en": "Light on requirements.",
+   "es": "Pide muy poco."
+  },
+  "text": {
+   "en": "A single executable, no runtime to install.",
+   "es": "Un solo ejecutable, sin nada más que instalar."
+  },
+  "items": [
+   {
+    "label": {
+     "en": "System",
+     "es": "Sistema"
+    },
+    "text": {
+     "en": "Windows 10 or 11, 64-bit",
+     "es": "Windows 10 u 11, 64 bits"
+    }
+   },
+   {
+    "label": {
+     "en": "Install",
+     "es": "Instalación"
+    },
+    "text": {
+     "en": "None: unzip and run facturalo.exe",
+     "es": "Ninguna: descomprime y abre facturalo.exe"
+    }
+   },
+   {
+    "label": {
+     "en": "Window",
+     "es": "Ventana"
+    },
+    "text": {
+     "en": "Resizable, from 560 × 420 px",
+     "es": "Redimensionable, desde 560 × 420 px"
+    }
+   },
+   {
+    "label": {
+     "en": "From source",
+     "es": "Desde el código"
+    },
+    "text": {
+     "en": "Rust stable and cargo build --release",
+     "es": "Rust estable y cargo build --release"
+    }
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": {
+    "en": "Does it issue legally valid electronic invoices?",
+    "es": "¿Emite facturas electrónicas con validez legal?"
+   },
+   "a": {
+    "en": "No. Facturalo tracks invoices you have already issued: who owes what, when it is due and what has been paid. Issue them with your usual billing system and record them here.",
+    "es": "No. Facturalo lleva el control de las facturas que ya emitiste: quién debe qué, cuándo vence y qué se ha pagado. Emítelas con tu sistema de facturación y regístralas aquí."
+   }
+  },
+  {
+   "q": {
+    "en": "Is it really free?",
+    "es": "¿Es gratis de verdad?"
+   },
+   "a": {
+    "en": "Yes. It is open source under the MIT license, with no ads and no paid tier.",
+    "es": "Sí. Es de código abierto con licencia MIT, sin anuncios ni plan de pago."
+   }
+  },
+  {
+   "q": {
+    "en": "Where is my data stored?",
+    "es": "¿Dónde se guardan mis datos?"
+   },
+   "a": {
+    "en": "In %APPDATA%\\facturalo\\datos.json on your computer. Use Settings to export a JSON backup whenever you like.",
+    "es": "En %APPDATA%\\facturalo\\datos.json, en tu equipo. Desde Ajustes puedes exportar una copia en JSON cuando quieras."
+   }
+  },
+  {
+   "q": {
+    "en": "Can I use another currency?",
+    "es": "¿Puedo usar otra moneda?"
+   },
+   "a": {
+    "en": "Yes. Choose COP, USD, EUR or MXN in Settings. Changing it only changes how amounts are shown and typed; it does not convert them.",
+    "es": "Sí. Elige COP, USD, EUR o MXN en Ajustes. Cambiarla solo cambia cómo se muestran y se escriben los importes; no los convierte."
+   }
+  },
+  {
+   "q": {
+    "en": "How do I import from Excel?",
+    "es": "¿Cómo importo desde Excel?"
+   },
+   "a": {
+    "en": "Save the sheet as CSV, then drop the file on the window or use Import CSV in Settings. Invoices whose customer and number already exist are skipped.",
+    "es": "Guarda la hoja como CSV y suelta el archivo en la ventana o usa Importar CSV en Ajustes. Se omiten las facturas cuyo cliente y número ya existen."
+   }
+  },
+  {
+   "q": {
+    "en": "Windows warns about an unknown publisher. Is that normal?",
+    "es": "Windows avisa de un editor desconocido. ¿Es normal?"
+   },
+   "a": {
+    "en": "The executable is not code-signed, so SmartScreen may show a warning. The source is public, and you can build the same program yourself with cargo.",
+    "es": "El ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. El código es público y puedes compilar el mismo programa tú mismo con cargo."
+   }
+  },
+  {
+   "q": {
+    "en": "Does it run on macOS or Linux?",
+    "es": "¿Funciona en macOS o Linux?"
+   },
+   "a": {
+    "en": "Releases are built for Windows only. The code is cross-platform Rust, but other systems are untested.",
+    "es": "Las versiones se compilan solo para Windows. El código es Rust multiplataforma, pero otros sistemas no se han probado."
+   }
+  }
+ ],
+ "cta": {
+  "title": {
+   "en": "Know what you are owed.",
+   "es": "Sabe lo que te deben."
+  },
+  "text": {
+   "en": "Download the zip, run it and add your first invoice.",
+   "es": "Descarga el zip, ábrelo y añade tu primera factura."
+  }
+ },
+ "links": {
+  "repo": "https://github.com/eyversp/facturalo",
+  "readme": "https://github.com/eyversp/facturalo#readme",
+  "readme_es": "https://github.com/eyversp/facturalo/blob/main/README-ES.md",
+  "releases": "https://github.com/eyversp/facturalo/releases",
+  "license": "https://github.com/eyversp/facturalo/blob/main/LICENSE"
+ }
+}
